@@ -142,7 +142,7 @@ function EditorContent({
       {/* Toolbar */}
       <div className="flex flex-col gap-2 border-b border-slate-200 bg-white p-4">
         <div className="flex items-center justify-between">
-          <h1 className="text-lg font-bold text-background">
+          <h1 className="text-lg font-bold ">
             Visual Component Editor
           </h1>
           <div className="flex items-center gap-2">
@@ -249,7 +249,7 @@ function EditorContent({
               value={code}
               onChange={(e) => setCode(e.target.value)}
               spellCheck={false}
-              className="flex-1 resize-none border-none p-4 font-mono text-sm outline-none focus:border-none focus:outline-none focus-visible:ring-0 focus-visible:ring-offset-0 focus-visible:outline-none text-background"
+              className="flex-1 resize-none border-none p-4 font-mono text-sm outline-none focus:border-none focus:outline-none focus-visible:ring-0 focus-visible:ring-offset-0 focus-visible:outline-none"
               placeholder={`export default function MyComponent() {
   return (
     <div style={{ padding: '20px' }}>

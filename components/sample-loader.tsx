@@ -21,22 +21,26 @@ export function SampleLoader({ onLoadSample }: SampleLoaderProps) {
         className="flex items-center gap-2 text-xs"
       >
         Sample
-        <ChevronDown size={14} className={`transition-transform ${isOpen ? "rotate-180" : ""}`} />
+        <ChevronDown
+          size={14}
+          className={`transition-transform ${isOpen ? "rotate-180" : ""}`}
+        />
       </Button>
 
       {isOpen && (
-        <div className="absolute text-primary top-full mt-2 right-0 z-50 bg-white text-background border border-slate-200 rounded-lg shadow-lg overflow-hidden min-w-max">
+        <div className="absolute top-full right-0 z-50 mt-2 min-w-max overflow-hidden rounded-md border-border  border-slate-200 bg-white text-primary shadow-lg">
           {SAMPLES.map((sample) => (
-            <button
+            <Button
+            variant={"ghost"}
               key={sample.name}
               onClick={() => {
                 onLoadSample(sample.code)
                 setIsOpen(false)
               }}
-              className="w-full px-4 py-2 text-left text-sm hover:bg-blue-50 hover:text-blue-900 transition-colors border-b border-slate-100 last:border-b-0 text-primary"
+              className="flex w-full rounded-none border-border text-sm font-normal"
             >
               {sample.name}
-            </button>
+            </Button>
           ))}
         </div>
       )}

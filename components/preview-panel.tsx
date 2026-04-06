@@ -167,7 +167,7 @@ export function PreviewPanel() {
 
   return (
     <div className="flex-1 overflow-auto bg-linear-to-br from-slate-50 to-slate-100 p-8 relative">
-      <VisualInspector />
+      {/* <VisualInspector /> */}
 
 
       <div className="rounded-lg border border-slate-200 bg-white shadow-sm">
